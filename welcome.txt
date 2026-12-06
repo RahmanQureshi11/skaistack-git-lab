@@ -1,1 +1,2 @@
 Welcome to SKAISTACK Git Lab
+Praciting Git commands on Linux
